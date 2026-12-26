@@ -10,8 +10,8 @@ A simple clone of the X (Twitter) home page, built to practise HTML and Tailwind
 
 ## Built with
 - HTML
-- Tailwind CSS 3
-- A little JavaScript
+- Tailwind CSS Ver - 3
+  
 
 ## How to run
 1. Run `npm install`
